@@ -1,119 +1,21 @@
 #EXTM3U
-#EXTINF:-1, Pop Rock Anos 80
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/pop-rock-anos-80.jpg", Pop Rock Anos 80
 https://stream.knbcdn.com.br/pop-rock-anos-80/playlist.m3u8
-#EXTINF:-1, Kboing FM HD
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/kboingfm.jpg", Kboing FM HD
 https://stream.knbcdn.com.br/kboing-fm/kbostream-hd/playlist.m3u8
-#EXTINF:-1, Emais FM HD
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/emais-hd.jpg", Emais FM HD
 https://stream.knbcdn.com.br/emais-fm/emais-hd/playlist.m3u8
-#EXTINF:-1, Pagode Sem Erro
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/pagode-sem-erro.jpg", Pagode Sem Erro
 https://stream.knbcdn.com.br/pagode-sem-erro/playlist.m3u8
-#EXTINF:-1, Ritmo Natalino
-https://stream.knbcdn.com.br/ritmo-natalino/playlist.m3u8
-#EXTINF:-1, Funkadão
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-funkadao.jpg", Funkadão
 https://stream.knbcdn.com.br/funkadao/playlist.m3u8
-#EXTINF:-1, Festa Disco
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-festa-disco.jpg", Festa Disco
 https://stream.knbcdn.com.br/festa-disco/playlist.m3u8
-#EXTINF:-1, As Mais Tocadas 2024
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/as-mais-tocadas-no-radio-em-2024.jpg", As Mais Tocadas 2024
 https://stream.knbcdn.com.br/as-mais-tocadas-no-radio-em-2024/playlist.m3u8
-#EXTINF:-1, Road Trip
-https://stream.knbcdn.com.br/road-trip/playlist.m3u8
-#EXTINF:-1, Brega Antigo
-https://stream.knbcdn.com.br/brega-antigo/playlist.m3u8
-#EXTINF:-1, Clássicos do Rap Nacional
-https://stream.knbcdn.com.br/classicos-do-rap-nacional/playlist.m3u8
-#EXTINF:-1, O Melhor da Pisadinha
-https://stream.knbcdn.com.br/o-melhor-da-pisadinha/playlist.m3u8
-#EXTINF:-1, Rolling Stones - 100 Maiores
-https://stream.knbcdn.com.br/as-100-maiores-todos-os-tempos-rolling-stones/playlist.m3u8
-#EXTINF:-1, Duetos Internacional
-https://stream.knbcdn.com.br/duetos-internacional/playlist.m3u8
-#EXTINF:-1, Duetos Nacionais
-https://stream.knbcdn.com.br/duetos-nacionais/playlist.m3u8
-#EXTINF:-1, Festa Pop
-https://stream.knbcdn.com.br/festa-pop/playlist.m3u8
-#EXTINF:-1, Halloween
-https://stream.knbcdn.com.br/halloween/playlist.m3u8
-#EXTINF:-1, Pop Brasil Anos 2000
-https://stream.knbcdn.com.br/pop-brasil-anos-2000/playlist.m3u8
-#EXTINF:-1, The Best of 70s
-https://stream.knbcdn.com.br/the-best-of-the-70s/playlist.m3u8
-#EXTINF:-1, Top 50 Billboard Brasil
-https://stream.knbcdn.com.br/top-50-billboard-brasil/playlist.m3u8
-#EXTINF:-1, Top 50 Billboard
-https://stream.knbcdn.com.br/top-50-billboard/playlist.m3u8
-#EXTINF:-1, Trilhas Românticas Cinema
-https://stream.knbcdn.com.br/trilhas-romanticas-de-cinema/playlist.m3u8
-#EXTINF:-1, Cafezinho
-https://stream.knbcdn.com.br/cafezinho/playlist.m3u8
-#EXTINF:-1, Desacelere
-https://stream.knbcdn.com.br/desacelere/playlist.m3u8
-#EXTINF:-1, Versões Brasil
-https://stream.knbcdn.com.br/versoes-brasil/playlist.m3u8
-#EXTINF:-1, Pra Chorar no Escuro
-https://stream.knbcdn.com.br/pra-chorar-no-escuro/playlist.m3u8
-#EXTINF:-1, Música Católica
-https://stream.knbcdn.com.br/musica-catolica/playlist.m3u8
-#EXTINF:-1, Acústico Brasil
-https://stream.knbcdn.com.br/acustico-brasil/playlist.m3u8
-#EXTINF:-1, K-Pop
-https://stream.knbcdn.com.br/kpop/playlist.m3u8
-#EXTINF:-1, Eletrônica
-https://stream.knbcdn.com.br/eletronica/playlist.m3u8
-#EXTINF:-1, Pagodelícia
-https://stream.knbcdn.com.br/pagodelicia/playlist.m3u8
-#EXTINF:-1, Nas Igrejas
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/nas-igrejas.jpg", Nas Igrejas
 https://stream.knbcdn.com.br/nas-igrejas/playlist.m3u8
-#EXTINF:-1, Pop Rock Nacional 80-90-00
-https://stream.knbcdn.com.br/pop-rock-nacional-80-90-2000/playlist.m3u8
-#EXTINF:-1, CCB
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/ccb.jpg", CCB
 https://stream.knbcdn.com.br/ccb/playlist.m3u8
-#EXTINF:-1, Hits FM
-https://stream.knbcdn.com.br/hits-fm/playlist.m3u8
-#EXTINF:-1, Classic Metal
-https://stream.knbcdn.com.br/classic-metal/playlist.m3u8
-#EXTINF:-1, Românticas
-https://stream.knbcdn.com.br/romanticas/playlist.m3u8
-#EXTINF:-1, Hard Rock Ballads
-https://stream.knbcdn.com.br/hard-rock-ballads/playlist.m3u8
-#EXTINF:-1, Hits Sertanejo
-https://stream.knbcdn.com.br/hits-sertanejo/playlist.m3u8
-#EXTINF:-1, Top Brasil
-https://stream.knbcdn.com.br/top-brasil/playlist.m3u8
-#EXTINF:-1, Carnaval
-https://stream.knbcdn.com.br/carnaval/playlist.m3u8
-#EXTINF:-1, Gospel Top Hits
-https://stream.knbcdn.com.br/gospel-top-hits/playlist.m3u8
-#EXTINF:-1, Sertanejo Apaixonado
-https://stream.knbcdn.com.br/sertanejo-apaixonado/playlist.m3u8
-#EXTINF:-1, Estouradas do Forró
-https://stream.knbcdn.com.br/estouradas-do-forro/playlist.m3u8
-#EXTINF:-1, Funcional Hit
-https://stream.knbcdn.com.br/funcional-hit/playlist.m3u8
-#EXTINF:-1, MPB Mix
-https://stream.knbcdn.com.br/mpb-mix/playlist.m3u8
-#EXTINF:-1, Pop Adolescente
-https://stream.knbcdn.com.br/pop-adolescente/playlist.m3u8
-#EXTINF:-1, Funk
-https://stream.knbcdn.com.br/funk/playlist.m3u8
-#EXTINF:-1, Hip Hop 2020
-https://stream.knbcdn.com.br/playlist-hip-hop-2020/playlist.m3u8
-#EXTINF:-1, Modão Sertanejo Raiz
-https://stream.knbcdn.com.br/modao-sertanejo-raiz/playlist.m3u8
-#EXTINF:-1, Dia do Publicitário
-https://stream.knbcdn.com.br/dia-do-publicitario/playlist.m3u8
-#EXTINF:-1, Rock Metal
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/rock-metal.jpg", Rock Metal
 https://stream.knbcdn.com.br/rock-metal/playlist.m3u8
-#EXTINF:-1, Axé Anos 90-00
-https://stream.knbcdn.com.br/axe-anos-90-e-2000/playlist.m3u8
-#EXTINF:-1, Glee Playlist
-https://stream.knbcdn.com.br/glee-playlist/playlist.m3u8
-#EXTINF:-1, Temas (Themes)
-https://stream.knbcdn.com.br/themes/playlist.m3u8
-#EXTINF:-1, Jazz Instrumental
-https://stream.knbcdn.com.br/jazz-instrumental/playlist.m3u8
-#EXTINF:-1, Lambada
-https://stream.knbcdn.com.br/lambada/playlist.m3u8
-#EXTINF:-1, Punk Rock
-https://stream.knbcdn.com.br/punk-rock/playlist.m3u8
-#EXTINF:-1, Festa Infantil
-https://stream.knbcdn.com.br/festa-infantil/playlist.m3u8
