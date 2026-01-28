@@ -1,21 +1,85 @@
 #EXTM3U
-#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/pop-rock-anos-80.jpg", Pop Rock Anos 80
-https://stream.knbcdn.com.br/pop-rock-anos-80/playlist.m3u8
-#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/kboingfm.jpg", Kboing FM HD
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/kboingfm.jpg",KBOING FM
 https://stream.knbcdn.com.br/kboing-fm/kbostream-hd/playlist.m3u8
-#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/emais-hd.jpg", Emais FM HD
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/emaisfm.jpg",EMAIS FM
 https://stream.knbcdn.com.br/emais-fm/emais-hd/playlist.m3u8
-#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/pagode-sem-erro.jpg", Pagode Sem Erro
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-pagode-sem-erro.jpg",PAGODE SEM ERRO
 https://stream.knbcdn.com.br/pagode-sem-erro/playlist.m3u8
-#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-funkadao.jpg", Funkadão
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-ritmo-natalino.jpg",RITMO NATALINO
+https://stream.knbcdn.com.br/ritmo-natalino/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-the-best-of-the-90s.jpg",THE BEST OF THE 90S
+https://stream.knbcdn.com.br/the-best-of-the-90s/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-funkadao.jpg",FUNKADAO
 https://stream.knbcdn.com.br/funkadao/playlist.m3u8
-#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-festa-disco.jpg", Festa Disco
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-festa-disco.jpg",FESTA DISCO
 https://stream.knbcdn.com.br/festa-disco/playlist.m3u8
-#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/as-mais-tocadas-no-radio-em-2024.jpg", As Mais Tocadas 2024
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-as-mais-tocadas-no-radio-em-2024.jpg",AS MAIS TOCADAS 2024
 https://stream.knbcdn.com.br/as-mais-tocadas-no-radio-em-2024/playlist.m3u8
-#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/nas-igrejas.jpg", Nas Igrejas
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-road-trip.jpg",ROAD TRIP
+https://stream.knbcdn.com.br/road-trip/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-brega-antigo.jpg",BREGA ANTIGO
+https://stream.knbcdn.com.br/brega-antigo/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-classicos-do-rap-nacional.jpg",CLASSICOS DO RAP NACIONAL
+https://stream.knbcdn.com.br/classicos-do-rap-nacional/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-o-melhor-da-pisadinha.jpg",O MELHOR DA PISADINHA
+https://stream.knbcdn.com.br/o-melhor-da-pisadinha/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-as-100-maiores-todos-os-tempos-rolling-stones.jpg",ROLLING STONES 100 MAIORES
+https://stream.knbcdn.com.br/as-100-maiores-todos-os-tempos-rolling-stones/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-duetos-internacional.jpg",DUETOS INTERNACIONAL
+https://stream.knbcdn.com.br/duetos-internacional/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-festa-pop.jpg",FESTA POP
+https://stream.knbcdn.com.br/festa-pop/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-pop-brasil-anos-2000.jpg",POP BRASIL ANOS 2000
+https://stream.knbcdn.com.br/pop-brasil-anos-2000/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-the-best-of-the-70s.jpg",THE BEST OF THE 70S
+https://stream.knbcdn.com.br/the-best-of-the-70s/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-trilhas-romanticas-de-cinema.jpg",TRILHAS CINEMA
+https://stream.knbcdn.com.br/trilhas-romanticas-de-cinema/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-cafezinho.jpg",CAFEZINHO
+https://stream.knbcdn.com.br/cafezinho/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-desacelere.jpg",DESACELERE
+https://stream.knbcdn.com.br/desacelere/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-pra-chorar-no-escuro.jpg",PRA CHORAR NO ESCURO
+https://stream.knbcdn.com.br/pra-chorar-no-escuro/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-musica-catolica.jpg",MUSICA CATOLICA
+https://stream.knbcdn.com.br/musica-catolica/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-kpop.jpg",KPOP
+https://stream.knbcdn.com.br/kpop/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-eletronica.jpg",ELETRONICA
+https://stream.knbcdn.com.br/eletronica/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-pagodelicia.jpg",PAGODELICIA
+https://stream.knbcdn.com.br/pagodelicia/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-nas-igrejas.jpg",NAS IGREJAS
 https://stream.knbcdn.com.br/nas-igrejas/playlist.m3u8
-#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/ccb.jpg", CCB
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-ccb.jpg",CCB
 https://stream.knbcdn.com.br/ccb/playlist.m3u8
-#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/rock-metal.jpg", Rock Metal
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-pop-rock-anos-80.jpg",POP ROCK ANOS 80
+https://stream.knbcdn.com.br/pop-rock-anos-80/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-classic-metal.jpg",CLASSIC METAL
+https://stream.knbcdn.com.br/classic-metal/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-romanticas.jpg",ROMANTICAS
+https://stream.knbcdn.com.br/romanticas/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-hard-rock-ballads.jpg",HARD ROCK BALLADS
+https://stream.knbcdn.com.br/hard-rock-ballads/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-hits-sertanejo.jpg",HITS SERTANEJO
+https://stream.knbcdn.com.br/hits-sertanejo/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-top-brasil.jpg",TOP BRASIL
+https://stream.knbcdn.com.br/top-brasil/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-gospel-top-hits.jpg",GOSPEL TOP HITS
+https://stream.knbcdn.com.br/gospel-top-hits/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-sertanejo-apaixonado.jpg",SERTANEJO APAIXONADO
+https://stream.knbcdn.com.br/sertanejo-apaixonado/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-estouradas-do-forro.jpg",ESTOURADAS DO FORRO
+https://stream.knbcdn.com.br/estouradas-do-forro/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-funcional-hit.jpg",FUNCIONAL HIT
+https://stream.knbcdn.com.br/funcional-hit/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-mpb-mix.jpg",MPB MIX
+https://stream.knbcdn.com.br/mpb-mix/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-funk.jpg",FUNK
+https://stream.knbcdn.com.br/funk/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-modao-sertanejo-raiz.jpg",MODAO SERTANEJO RAIZ
+https://stream.knbcdn.com.br/modao-sertanejo-raiz/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-rock-metal.jpg",ROCK METAL
 https://stream.knbcdn.com.br/rock-metal/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-logo="https://static-kbo-site.knbcdn.com.br/kboingfm/img-radios/radio-festa-infantil.jpg",FESTA INFANTIL
+https://stream.knbcdn.com.br/festa-infantil/playlist.m3u8
